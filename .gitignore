@@ -1,7 +1,7 @@
-@'
 # Build directories
 /build/
 /out/
+/tmp/
 /cmake-build-*/
 
 # Compiled binaries
@@ -42,4 +42,3 @@ Desktop.ini
 # Test results
 Testing/
 coverage/
-'@ | Set-Content -Encoding ASCII .gitignore

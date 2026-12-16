@@ -31,6 +31,8 @@ add_executable(UrbanFlow
     src/main.cpp
     src/graphics/Shader.cpp
     src/graphics/Mesh.cpp
+    src/graphics/Hud.cpp
+    src/scene/CityScene.cpp
 )
 
 target_include_directories(UrbanFlow PRIVATE

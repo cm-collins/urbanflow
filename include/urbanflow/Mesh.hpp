@@ -10,10 +10,9 @@ struct Vertex {
     float x;
     float y;
     float z;
-
-    float red;
-    float green;
-    float blue;
+    float nx;
+    float ny;
+    float nz;
 };
 
 class Mesh {

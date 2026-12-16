@@ -29,9 +29,9 @@ Mesh::Mesh(const std::vector<Vertex>& vertices) {
 
     glEnableVertexAttribArray(0);
 
-    // Vertex colour.
+    // Vertex normal.
     glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, sizeof(Vertex),
-                          reinterpret_cast<void*>(offsetof(Vertex, red)));
+                          reinterpret_cast<void*>(offsetof(Vertex, nx)));
 
     glEnableVertexAttribArray(1);
 
